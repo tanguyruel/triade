@@ -164,6 +164,7 @@
   U('meet_empty', `Dans chaque association, nous recueillons les témoignages des équipes. Premières rencontres dès {depart}.`, `In each organisation, we collect the testimonials of the teams. First meetings from {depart}.`, `In jeder Organisation sammeln wir die Berichte der Teams. Erste Begegnungen ab {depart}.`, `In ogni associazione raccogliamo le testimonianze delle squadre. Primi incontri da {depart}.`, `Σε κάθε οργάνωση συλλέγουμε τις μαρτυρίες των ομάδων. Οι πρώτες συναντήσεις θα γίνουν από {depart}.`);
 
   // Soutiens et sponsors
+  U('home_sup_merci', `Un grand merci à eux pour leur soutien.`, `A big thank you to them for their support.`, `Ein großes Dankeschön für ihre Unterstützung.`, `Un grande grazie a loro per il sostegno.`, `Ένα μεγάλο ευχαριστώ για τη στήριξή τους.`);
   U('sup_eyebrow', `Sponsors et soutiens`, `Sponsors and supporters`, `Sponsoren und Unterstützer`, `Sponsor e sostenitori`, `Χορηγοί και υποστηρικτές`);
   U('sup_h1', `Merci à celles et ceux qui rendent ce voyage *possible*`, `Thank you to everyone who makes this journey *possible*`, `Danke an alle, die diese Reise *möglich* machen`, `Grazie a chi rende questo viaggio *possibile*`, `Ευχαριστούμε όσους κάνουν αυτό το ταξίδι *εφικτό*`);
   U('sup_lede', `Du matériel, un hébergement ou un soutien financier : autant de coups de pouce qui rendent l’aventure possible.`, `Gear, a place to stay or financial support: every helping hand makes the adventure possible.`, `Material, eine Unterkunft oder finanzielle Unterstützung: jede Hilfe macht das Abenteuer möglich.`, `Attrezzatura, un alloggio o un sostegno economico: ogni aiuto rende possibile l’avventura.`, `Εξοπλισμός, διαμονή ή οικονομική στήριξη: κάθε βοήθεια κάνει την περιπέτεια εφικτή.`);
@@ -330,6 +331,8 @@
     `Η συγκέντρωση χρημάτων του TRIADE **προορίζεται για τις οργανώσεις** προστασίας της φύσης που συναντάμε στον δρόμο.\n\nΔώστε ό,τι θέλετε, όποτε θέλετε: 10 €, 25 €, 50 €, 100 € ή οποιοδήποτε άλλο ποσό, εφάπαξ ή κάθε μήνα.\n\n**Μη θέτετε ποτέ τον εαυτό σας σε δύσκολη θέση για να δωρίσετε.** Δεν υπάρχει κανένα εμπορικό αντάλλαγμα: μόνο η ευγνωμοσύνη μας και νέα από τον δρόμο.\n\nΟ τρόπος κατανομής μεταξύ των οργανώσεων και οι ακριβείς λεπτομέρειες θα παρουσιαστούν εδώ με το άνοιγμα.`);
 
   // Soutiens
+  C(`Merci à Naturavelo pour son soutien.`, `Thank you to Naturavelo for their support.`, `Danke an Naturavelo für die Unterstützung.`, `Grazie a Naturavelo per il sostegno.`, `Ευχαριστούμε τη Naturavelo για τη στήριξη.`);
+  C(`Merci à Squirt Cycling Products pour son soutien.`, `Thank you to Squirt Cycling Products for their support.`, `Danke an Squirt Cycling Products für die Unterstützung.`, `Grazie a Squirt Cycling Products per il sostegno.`, `Ευχαριστούμε τη Squirt Cycling Products για τη στήριξη.`);
   C(`Notre itinéraire est tracé sur Komoot.`, `Our route is planned on Komoot.`, `Unsere Route planen wir mit Komoot.`, `Il nostro itinerario è tracciato su Komoot.`, `Η διαδρομή μας σχεδιάζεται στο Komoot.`);
 
   // Légendes du bandeau de photos (lieux et étapes)

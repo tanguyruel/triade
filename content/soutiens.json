@@ -5,6 +5,18 @@
       "url": "https://www.komoot.com",
       "phrase": "Notre itinéraire est tracé sur Komoot.",
       "logo": "assets/img/soutien-komoot.svg"
+    },
+    {
+      "nom": "Naturavelo",
+      "url": "https://www.naturavelo.com",
+      "phrase": "Merci à Naturavelo pour son soutien.",
+      "logo": "assets/img/soutien-naturavelo.jpg"
+    },
+    {
+      "nom": "Squirt Cycling Products",
+      "url": "https://www.squirtcyclingproducts.com",
+      "phrase": "Merci à Squirt Cycling Products pour son soutien.",
+      "logo": "assets/img/soutien-squirt.png"
     }
   ]
 }
