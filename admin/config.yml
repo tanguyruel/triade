@@ -10,6 +10,7 @@ backend:
   name: github
   repo: tanguyruel/triade   # À changer si le dépôt est renommé ou déplacé
   branch: main
+  auth_methods: [token]   # Le bouton « avec GitHub » demanderait un serveur OAuth
   commit_messages:
     create: "Site : ajout dans {{collection}}"
     update: "Site : mise à jour de {{collection}}"
