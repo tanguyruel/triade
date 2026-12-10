@@ -1,16 +1,3 @@
 {
-  "jours": [
-    {
-      "date": "2026-12-10 18:30",
-      "auteur": "L'équipe",
-      "lieu": "belande",
-      "pays": "lisonland",
-      "titre": "",
-      "texte": "",
-      "photos": [
-        "/photos/photo_profil_coloc.webp"
-      ],
-      "video": ""
-    }
-  ]
+  "jours": []
 }
